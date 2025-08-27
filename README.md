@@ -41,8 +41,7 @@ The notebook includes the following visualizations and insights:
 - Pandas
 - Matplotlib
 - Seaborn
-- Jupyter Notebook
-
+- Google colab
 
 ## 🚀 How to Run
 1. Clone this repository
